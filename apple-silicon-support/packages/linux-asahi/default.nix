@@ -17,7 +17,7 @@ let
     {
       stdenv,
       lib,
-      fetchFromGitHub,
+      fetchgit,
       buildLinux,
       ...
     }:
