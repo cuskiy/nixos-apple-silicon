@@ -29,13 +29,12 @@ let
         version = "7.3.8";
         modDirVersion = version;
         extraMeta.branch = "7.3";
-
-        src = fetchFromGitHub {
-          owner = "AsahiLinux";
-          repo = "linux";
-          tag = "asahi-7.3.8-1";
-          hash = "sha256-ZwJRHqYKeVl2ZQroNhwSa+b5AGRbdk4FJmnq+GkTCTA=";
-        };
+   src = fetchgit {                                                                              
+     name = "source";                                                                            
+     url = "https://github.com/AsahiLinux/linux.git";                                            
+     rev = "a6325161b224068eb5fda5b9a0fdb484d7ae20f7";                                           
+     hash = "sha256-ZwJRHqYKeVl2ZQroNhwSa+b5AGRbdk4FJmnq+GkTCTA=";                               
+   };     
 
         kernelPatches = [
           {
